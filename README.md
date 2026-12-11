@@ -26,7 +26,10 @@ half_add_sub_tb.v	Stimulus and VCD generation
 ### Truth Table
 
 
-<img width="645" height="87" alt="TT3" src="https://github.com/user-attachments/assets/37e33bb3-d647-45d5-b610-c255d7e41b8b" />
+<img width="1140" height="592" alt="image" src="https://github.com/user-attachments/assets/6b67d841-994d-4917-8c5d-18119de86ea5" />
+<img width="848" height="368" alt="image" src="https://github.com/user-attachments/assets/91219179-9d16-42a4-88c5-c8ef2fc8cb1f" />
+
+
 
 ### Simulation Procedure
 
